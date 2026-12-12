@@ -22,6 +22,8 @@ Everything here is synthetic. The learners, their mastery and their answers come
 | multi_agent | 0.647 | 0.671 | 0.224 |
 | random | 0.716 | 0.630 | 0.183 |
 
+![Session, delayed-test and mastery results by policy](figures/tutor_policies.png)
+
 - Giving the answer every time gets every question right during sessions and the lowest delayed score: 24.6 points below the multi-agent policy (paired 95% interval 23.8 to 25.4). This is built into the simulator, which assumes revealing an answer teaches little, so treat it as a sanity check, not a discovery.
 - The adaptive policies did not clearly beat a simple hint rule. Multi-agent minus fixed hint on the delayed test was +0.4 points (−0.1 to +0.9). For novice learners the fixed hint rule was the best of the three.
 - Noise and model mismatch hardly moved the ranking. With 25% of answers misread, the three adaptive and hint policies stayed within about 1 point of each other.
