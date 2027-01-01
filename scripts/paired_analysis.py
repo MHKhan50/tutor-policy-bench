@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from tutor_policy_bench.simulator import PROFILES, run_episode  # noqa: E402
+from tutor_policy_bench.simulator import PROFILES, run_episode
 
 BASELINES = ("direct_answer", "fixed_hint", "bkt_threshold", "random")
 METRICS = ("delayed_transfer_accuracy", "immediate_accuracy", "mastery_gain")

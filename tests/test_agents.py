@@ -1,6 +1,12 @@
 import unittest
-from tutor_policy_bench.agents import misconception_agent, pedagogical_planner, progress_evaluator
+
+from tutor_policy_bench.agents import (
+    misconception_agent,
+    pedagogical_planner,
+    progress_evaluator,
+)
 from tutor_policy_bench.model import Observation
+
 
 class AgentTests(unittest.TestCase):
     def test_planner_action(self):

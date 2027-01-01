@@ -5,6 +5,7 @@ import statistics
 from collections import defaultdict
 from pathlib import Path
 
+
 def calibrate(input_path, output_path):
     aggregates = defaultdict(lambda: {"n": 0, "correct": 0, "hints": [], "attempts": [], "times": []})
     with open(input_path, "r", newline="", encoding="utf-8-sig") as handle:

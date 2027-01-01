@@ -2,8 +2,8 @@
 import unittest
 
 from tutor_policy_bench.simulator import (
-    run_episode,
     _stream_rng,
+    run_episode,
 )
 
 

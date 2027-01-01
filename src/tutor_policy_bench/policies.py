@@ -1,6 +1,7 @@
 import random
+
 from .agents import pedagogical_planner, progress_evaluator
-from .model import Observation
+
 
 def choose_action(name, observation, rng=None):
     rng = rng or random.Random(0)

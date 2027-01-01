@@ -1,7 +1,9 @@
 import json
 import urllib.error
 import urllib.request
+
 from .model import ACTIONS
+
 
 def parse_action_response(raw_text):
     try:

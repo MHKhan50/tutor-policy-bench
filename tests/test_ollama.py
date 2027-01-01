@@ -1,5 +1,7 @@
 import unittest
+
 from tutor_policy_bench.ollama import parse_action_response
+
 
 class OllamaTests(unittest.TestCase):
     def test_valid(self):
